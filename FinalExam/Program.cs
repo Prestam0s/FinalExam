@@ -13,8 +13,9 @@
 // Question5();
 // Question6();
 // Question7();
-
-
+// Question8();
+// Question9();
+Question10();
 
 static void Question1()
 {
@@ -116,10 +117,43 @@ static void Question8()
         userAttempts += 1;
         while (userGuess != magicWord)
         {
-            System.Console.WriteLine("Try again: ");
+            System.Console.Write("Try again: ");
             userGuess = Console.ReadLine().ToLower();
             userAttempts += 1;
         }
     }
     System.Console.WriteLine($"Correct! It tooke you {userAttempts} attempts.");
+}
+
+static void Question9()
+{
+    System.Console.Write("Enter a positive whole number: ");
+    int wholeNumber = Convert.ToInt32(Console.ReadLine());
+    int sumOfNumbers = 0;
+     for (int i = 0; i <= wholeNumber; i++ )
+    {
+        sumOfNumbers += i;
+    }
+    System.Console.WriteLine($"The sum of the numbers from 1 to {wholeNumber} is {sumOfNumbers}.");
+}
+
+static void Question10()
+{
+    string again = "y";
+    do
+    {
+        System.Console.Write("Enter a number: ");
+        double userNumber = Convert.ToDouble(Console.ReadLine());
+        System.Console.WriteLine($"{userNumber} doubled is {userNumber * 2}");
+        System.Console.Write("Go again (y/n): ");
+        again = Console.ReadLine().ToLower();    
+    }while(again != "n");
+    System.Console.WriteLine("Goodbye!");
+}
+
+static void Question11()
+{
+    System.Console.Write("How many rows? ");
+    int rows = Convert.ToInt32(Console.ReadLine());
+    
 }
