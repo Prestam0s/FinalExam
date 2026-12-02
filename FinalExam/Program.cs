@@ -15,7 +15,9 @@
 // Question7();
 // Question8();
 // Question9();
-Question10();
+// Question10();
+// Question11();
+Question12();
 
 static void Question1()
 {
@@ -155,5 +157,26 @@ static void Question11()
 {
     System.Console.Write("How many rows? ");
     int rows = Convert.ToInt32(Console.ReadLine());
+    string[] columns = new string[rows];
+    for(int row = 1; row <= rows; row++)
+    {
+        for (int col = 1; col <= row; col++)
+        {
+            System.Console.Write("*");
+        }
+        System.Console.WriteLine();
+    } 
+}
+
+static void Question12()
+{
     
+    System.Console.Write("Temperature in celsius: ");
+    double celsius = Convert.ToDouble(Console.ReadLine());
+    System.Console.WriteLine($" {celsius} Celsius is {CelsiusToFahrenheit(celsius)} Fahrenheit.");
+    static double CelsiusToFahrenheit(double celsius)
+    {
+        double fahrenheit = celsius * 9/5 + 32;
+        return fahrenheit;
+    }
 }
